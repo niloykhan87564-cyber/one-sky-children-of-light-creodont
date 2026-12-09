@@ -195,4 +195,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Sky: Children of the Light · Updated 2026-12-08 · Shared under the MIT License*
+*Sky: Children of the Light · Updated 2026-12-09 · Shared under the MIT License*
